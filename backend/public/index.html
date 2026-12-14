@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie Hub Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Foodie Hub</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <h2>Welcome to Foodie Hub</h2>
+        <p>Delicious Food, Happy Moments!</p>
+        <a href="#menu" class="btn" onclick="welcomeMessage()">Explore Menu</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+
+        <h2>Our Special Menu</h2>
+
+        <!-- Cart Count -->
+        <p>Cart Items: <span id="cart-count">0</span></p>
+
+        <!-- Dynamic Menu from MySQL -->
+        <div class="menu-container" id="menu-container">
+            <p>Loading menu...</p>
+        </div>
+
+        <button onclick="showMenu()">View Menu Details</button>
+
+        <!-- Cart Details -->
+        <div id="cart-details">
+            <h3>Your Cart</h3>
+            <ul id="cart-list"></ul>
+        </div>
+
+        <!-- Total Amount -->
+        <p>
+            <strong>Total Amount: ₹<span id="cart-total">0.00</span></strong>
+        </p>
+
+        <div id="customer-details">
+    <h3>Customer Details</h3>
+
+    <input type="text" id="customer-name"
+        placeholder="Enter your name">
+
+    <input type="tel" id="customer-phone"
+        placeholder="Enter your phone number">
+
+    <button onclick="placeOrder()">Place Order</button>
+</div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            We serve delicious food prepared with fresh ingredients
+            and lots of love.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: arshathbasha03@gmail.com</p>
+        <p>Phone: +91 952447556</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Foodie Hub. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>
